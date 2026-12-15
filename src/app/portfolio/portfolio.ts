@@ -82,10 +82,10 @@ export class Portfolio {
     { category: "Operating Systems", items: ["Ubuntu", "Red Hat Enterprise Linux", "AlmaLinux"]},
     { category: "Cloud Infrastructure", items: ["AWS", "Microsoft Azure", "DigitalOcean", "Cloudflare"]},
     { category: "Container & Orchestration", items: ["Docker", "Kubernetes", "Terraform"]},
-    { category: "CI/C Automation", items: ["GitHUb Actions", "Jenkins", "GitLab CI/CD", "Ansible"]},
+    { category: "CI/C Automation", items: ["GitHub Actions", "Jenkins", "GitLab CI/CD", "Ansible"]},
     { category: "Monitoring & Observability", items: ["Prometheus", "Grafana", "ELK Stack", "Loki", "Netdata"]},
     { category: "Databases", items: ["PostgreSQL", "MongoDB", "Firebase", "MySQL"]},
-    { category: "Framework Technologies", items: ["SPring Boot", "Django", "NestJS", "Angular"]},
+    { category: "Framework Technologies", items: ["Spring Boot", "ASP.NET Core", "Django", "NestJS", "Angular"]},
   ];
 
   experience = [
