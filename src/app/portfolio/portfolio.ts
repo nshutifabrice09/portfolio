@@ -48,6 +48,13 @@ export class Portfolio {
       link: "https://isoko-ry-ubumenyi-frontend.vercel.app/"
     },
     {
+      title: "Umuhinzi",
+      tech: "C#, .NET 10, ASP.NET Core, Entity Framework Core, PostgreSQL, Docker, Postman.",
+      description: "Umuhinzi is a farm-to-table produce traceability REST API built with C# and ASP.NET Core. It tracks farms, batches, certificates, audit reports, harvest and transport records, so buyers can verify eco-friendly practices and fair labor use.",
+      year: "2025",
+      link: "https://github.com/nshutifabrice09/Umuhinzi.git"
+    },
+    {
       title: "Sustainable Food Tracker",
       tech: "Spring Boot, PostgreSQL. Postman, Docker, Vercel, Angular, TypeScript, JavaScript.",
       description: "A blockchain-enabled system that tracks produce from farm to table, verifying eco-friendly practices and fair labor use.",
