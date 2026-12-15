@@ -83,27 +83,34 @@ export class Portfolio {
 
   experience = [
     {
+      role: "Lead Developer",
+      company: "HuzaMed",
+      period: "July 2026 - November 2026",
+      description: "Develop and ship NestJS backend and UI features for a health-sector directory platform,"
+    },
+
+    {
       role: "DevOps & Full Stack Software Engineer",
       company: "Ijambo",
-      period: "May 2026 - Present",
+      period: "February 2026 - July 2026",
       description: "Build and deploy full stack features while managing cloud infrastructure, CI/CD pipelines, and monitoring."
     },
     {
       role: "DevOps Engineer",
       company: "GC Technologies Ltd",
-      period: "2025 - 2026",
+      period: "November 2025 - July 2026",
       description: "Manage cloud infrastructure and streamlined CI/CD workflows."
     },
     {
       role: "AI Engineer & System Design",
       company: "RWAiGHT",
-      period: "2023 - 2025",
+      period: "October 2023 - September 2025",
       description: "Engineered scalable AI systems and optimized system performance."
     },
     {
       role: "Python Junior Developer Intern",
       company: "HYO Group",
-      period: "2022 - 2023",
+      period: "June 2022 - June 2023",
       description: "Contributed to SaaS development using Python and web technologies."
     }
   ];
