@@ -78,10 +78,10 @@ export class Portfolio {
   ];
 
   skills = [
-    { category: "Programming Languages", items: ["Java", "Python", "JavaScript", "C++"]},
+    { category: "Programming Languages", items: ["Java", "C#", "Python", "JavaScript", "TypeScript", "C++"]},
     { category: "Operating Systems", items: ["Ubuntu", "Red Hat Enterprise Linux", "AlmaLinux"]},
-    { category: "Cloud Infrastructure", items: ["AWS", "Microsoft Azure", "DigitalOcean", "Terraform", "Cloudflare"]},
-    { category: "Container & Orchestration", items: ["Docker", "Kubernetes"]},
+    { category: "Cloud Infrastructure", items: ["AWS", "Microsoft Azure", "DigitalOcean", "Cloudflare"]},
+    { category: "Container & Orchestration", items: ["Docker", "Kubernetes", "Terraform"]},
     { category: "CI/C Automation", items: ["GitHUb Actions", "Jenkins", "GitLab CI/CD", "Ansible"]},
     { category: "Monitoring & Observability", items: ["Prometheus", "Grafana", "ELK Stack", "Loki", "Netdata"]},
     { category: "Databases", items: ["PostgreSQL", "MongoDB", "Firebase", "MySQL"]},
